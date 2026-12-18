@@ -41,7 +41,7 @@
     "markdown-it": "^15.0.3",
     "mysql2": "^3.24.6",
     "nodemailer": "^10.1.7",
-    "nuxt": "^4.6.2",
+    "nuxt": "^4.7.1",
     "nuxt-auth-utils": "^0.5.32",
     "radius": "^1.1.4",
     "tailwindcss": "^4.3.3",
