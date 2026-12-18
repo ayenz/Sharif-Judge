@@ -11,6 +11,9 @@
     "vitepress": "^1.6.4"
   },
   "allowScripts": {
-    "esbuild@0.21.5": true
+    "esbuild@0.25.12": true
+  },
+  "overrides": {
+    "vite": "^6.4.6"
   }
 }
