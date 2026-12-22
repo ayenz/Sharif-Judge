@@ -39,7 +39,7 @@
     "fflate": "^0.8.3",
     "ldapts": "^9.2.0",
     "markdown-it": "^15.0.3",
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.27.0",
     "nodemailer": "^10.1.7",
     "nuxt": "^4.7.1",
     "nuxt-auth-utils": "^0.5.32",
