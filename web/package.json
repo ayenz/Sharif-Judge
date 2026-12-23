@@ -56,10 +56,30 @@
     "vitest": "^5.0.5",
     "vue-tsc": "^3.3.13"
   },
+  "overrides": {
+    "@vercel/nft": {
+      "@mapbox/node-pre-gyp": {
+        "tar": "^8.0.2"
+      }
+    },
+    "exceljs": {
+      "unzipper": "^0.12.5",
+      "uuid": "^11.1.1"
+    },
+    "nitropack": {
+      "readdir-glob": {
+        "minimatch": "^11.0.8"
+      }
+    },
+    "fontless": {
+      "esbuild": "^0.28.2"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
+    }
+  },
   "allowScripts": {
-    "esbuild@0.18.20": true,
     "esbuild@0.25.12": true,
-    "esbuild@0.27.7": true,
     "esbuild@0.28.2": true,
     "vue-demi@0.14.10": true,
     "fsevents@2.3.3": true
